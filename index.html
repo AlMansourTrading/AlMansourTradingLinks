@@ -256,7 +256,7 @@
   
   <script>
       function downloadVCard(){
-        var vcf="BEGIN:VCARD\r\nVERSION:3.0\r\nFN:Al Mansour Trading - المنصور للتجارة\r\nN:Al Mansour Trading - المنصور للتجارة;;;;\r\nNOTE:المنصة الرسمية للروابط والتواصل\r\nTEL;TYPE=CELL:+963992859231\r\nADR;TYPE=WORK:;;Damascus - syria;;;;\r\nURL:https://.github.io/voltbio\r\nEND:VCARD";
+        var vcf="BEGIN:VCARD\r\nVERSION:3.0\r\nFN:Al Mansour Trading - المنصور للتجارة\r\nN:Al Mansour Trading<br>المنصور للتجارة;;;;\r\nNOTE:المنصة الرسمية للروابط والتواصل\r\nTEL;TYPE=CELL:+963992859231\r\nADR;TYPE=WORK:;;Damascus - syria;;;;\r\nURL:https://.github.io/voltbio\r\nEND:VCARD";
         var b=new Blob([vcf],{type:'text/vcard;charset=utf-8'});
         var u=URL.createObjectURL(b);
         var a=document.createElement('a');
